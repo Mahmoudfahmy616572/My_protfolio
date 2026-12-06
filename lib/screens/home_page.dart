@@ -1848,6 +1848,27 @@ class _ProjectsSection extends StatelessWidget {
 
     final allProjects = [
       _Project(
+        name: t.tr('project_shamel'),
+        description: t.tr('project_shamel_desc'),
+        shortDescription: t.tr('project_shamel_desc_short'),
+        imagePath: 'assets/images/Shamel.png',
+        playStoreUrl:
+            'https://play.google.com/store/apps/details?id=com.shameel.app',
+        seniority: SeniorityLevel.senior,
+        techStack: const [
+          'Flutter',
+          'Dart',
+          'Supabase',
+          'BLoC',
+          'go_router',
+          'FCM',
+          'OpenStreetMap',
+        ],
+        screenshots: const [
+          'assets/screenshots/shamel/shamel_01.png',
+        ],
+      ),
+      _Project(
         name: t.tr('project_unipath'),
         description: t.tr('project_unipath_desc'),
         shortDescription: t.tr('project_unipath_desc_short'),

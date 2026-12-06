@@ -54,6 +54,11 @@ class AppLocalizations {
     'filter_intermediate': 'Intermediate',
     'filter_senior': 'Senior',
     'projects': 'Projects',
+    'project_shamel': 'Shamel (SHAMEL)',
+    'project_shamel_desc_short':
+        'Multi-role delivery app (customer, manager, store owner and courier) built with Flutter and Supabase - live on Google Play.',
+    'project_shamel_desc':
+        'One Flutter codebase for Android and iOS with a fully Arabic RTL interface serving four roles: customer, manager, store owner and delivery courier. Designed, built and released on Google Play in one month.\n\n• Supabase Auth, row-level security, Realtime and Storage\n• BLoC state management, go_router navigation and an order state machine\n• OpenStreetMap maps and FCM push notifications\n• Offer-review system, API integrations, automated test coverage and Play Store release\n\nTech Stack: Flutter, Dart, Supabase, BLoC, go_router, OpenStreetMap, FCM',
     'project_unipath': 'UniPath',
     'project_unipath_desc_short':
         'AI-powered platform helping students navigate German university admissions.',
@@ -170,6 +175,11 @@ class AppLocalizations {
     'filter_intermediate': 'متوسط',
     'filter_senior': 'متقدم',
     'projects': 'المشاريع',
+    'project_shamel': 'شامل (SHAMEL)',
+    'project_shamel_desc_short':
+        'تطبيق توصيل متعدد الفئات (عميل، مدير، صاحب متجر، مندوب) بـ Flutter وSupabase - متاح على Google Play.',
+    'project_shamel_desc':
+        'كود Flutter واحد لأندرويد وiOS بواجهة عربية RTL كاملة تخدم 4 أدوار: عميل، مدير، صاحب متجر، ومندوب توصيل. اتصمّم واتبنى واتنشر على Google Play في شهر واحد.\n\n• Supabase Auth وصلاحيات RLS وRealtime وStorage\n• إدارة حالة BLoC وتنقّل go_router وآلة حالة للطلبات\n• خرائط OpenStreetMap وإشعارات FCM\n• نظام مراجعة العروض، ربط APIs، تغطية اختبارات آلية، وتجهيز النشر على المتجر\n\nالتقنيات: Flutter، Dart، Supabase، BLoC، go_router، OpenStreetMap، FCM',
     'project_unipath': 'UniPath',
     'project_unipath_desc_short':
         'منصة مدعومة بالذكاء الاصطناعي لمساعدة الطلاب في التقديم للجامعات الألمانية.',
